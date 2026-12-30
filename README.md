@@ -9,6 +9,8 @@
 ![KiCad 10](https://img.shields.io/badge/KiCad-10-314CB0)
 ![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)
 
+More from Somerled Design, including electronics kits, at [shop.somerled.design](https://shop.somerled.design).
+
 > **Beta (0.3.0).** KiCad 10 only. So far it has been tested on one real board (an ATtiny10
 > programming fixture on a 24 × 56 hole stripboard). It works well there, but expect rough
 > edges on other boards. Keep backups, check the DRC, and please report what you find.
